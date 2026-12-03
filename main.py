@@ -11,7 +11,7 @@ PHONE_CONFIDENCE_THRESHOLD = 0.50
 mp_face_mesh = mp.solutions.face_mesh
 face_mesh = mp_face_mesh.FaceMesh(refine_landmarks=True)
 
-model = YOLO("yolov8n.pt")  # Use yolov8s.pt for higher accuracy at lower speed.
+model = YOLO("yolo26n.pt")  # Use yolov8s.pt for higher accuracy at lower speed.
 
 cap = cv2.VideoCapture(0)
 
