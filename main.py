@@ -75,7 +75,7 @@ while True:
             3,
         )
 
-    cv2.imshow("Real-time Concentration Tracker", frame)
+    cv2.imshow("Rivet: FocusBot", frame)
 
     if cv2.waitKey(1) & 0xFF == 27:
         break
